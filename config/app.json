@@ -1,0 +1,12 @@
+{
+  "name": "workrally-lab",
+  "version": "1.0.0",
+  "features": [
+    "create-repo",
+    "fork-repo",
+    "push-files",
+    "create-branch",
+    "pull-request",
+    "issue-workflow"
+  ]
+}
